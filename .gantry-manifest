@@ -11,6 +11,7 @@ docs/README.md
 docs/auth.md
 docs/errors.md
 docs/managers/ai.md
+docs/managers/ai_sessions.md
 docs/managers/ai_studio.md
 docs/managers/app_item_associations.md
 docs/managers/archives.md
@@ -107,6 +108,7 @@ gantryruntime/runtime.go
 gantryruntime/webhooks.go
 go.mod
 managers/ai.go
+managers/ai_sessions.go
 managers/ai_studio.go
 managers/app_item_associations.go
 managers/archives.go
@@ -196,6 +198,7 @@ managers/webhooks.go
 managers/workflows.go
 managers/zip_downloads.go
 schemas/ai.go
+schemas/ai_sessions.go
 schemas/ai_studio.go
 schemas/app_item_associations.go
 schemas/archives.go

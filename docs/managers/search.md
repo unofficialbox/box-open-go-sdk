@@ -46,7 +46,7 @@ fmt.Println(result)
 | `include_recent_shared_links` | query | `bool` | no |
 | `fields` | query | `[]string` | no |
 | `offset` | query | `int64` | no |
-| `deleted_user_ids` | query | `[]string` | no |
+| `deleter_user_ids` | query | `[]string` | no |
 | `deleted_at_range` | query | `[]string` | no |
 
 **Returns:** `SearchResultsResponse`

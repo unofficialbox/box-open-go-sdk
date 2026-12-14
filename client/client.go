@@ -9,6 +9,7 @@ import (
 // Client is the single entry point: one field per resource manager.
 type Client struct {
 	Ai                                          *managers.AiManager
+	AiSessions                                  *managers.AiSessionsManager
 	AiStudio                                    *managers.AiStudioManager
 	AppItemAssociations                         *managers.AppItemAssociationsManager
 	Archives                                    *managers.ArchivesManager
@@ -115,6 +116,7 @@ func (c *Client) WithAsUserHeader(userID string) *Client {
 func newClient(session *gantryruntime.Client) *Client {
 	c := &Client{session: session}
 	c.Ai = managers.NewAiManager(session)
+	c.AiSessions = managers.NewAiSessionsManager(session)
 	c.AiStudio = managers.NewAiStudioManager(session)
 	c.AppItemAssociations = managers.NewAppItemAssociationsManager(session)
 	c.Archives = managers.NewArchivesManager(session)

@@ -63,7 +63,7 @@ type SearchGetOptions struct {
 	IncludeRecentSharedLinks *bool
 	Fields                   []string
 	Offset                   *int64
-	DeletedUserIds           []string
+	DeleterUserIds           []string
 	DeletedAtRange           []string
 }
 
@@ -127,8 +127,8 @@ func (m *SearchManager) Get(ctx context.Context, opts *SearchGetOptions) (*schem
 		if opts.Offset != nil {
 			req = gantryruntime.WithQuery(req, "offset", strconv.FormatInt((*opts.Offset), 10))
 		}
-		if opts.DeletedUserIds != nil {
-			req = gantryruntime.WithQuery(req, "deleted_user_ids", strings.Join(opts.DeletedUserIds, ","))
+		if opts.DeleterUserIds != nil {
+			req = gantryruntime.WithQuery(req, "deleter_user_ids", strings.Join(opts.DeleterUserIds, ","))
 		}
 		if opts.DeletedAtRange != nil {
 			req = gantryruntime.WithQuery(req, "deleted_at_range", strings.Join(opts.DeletedAtRange, ","))
