@@ -10,5 +10,5 @@ const (
 	EngineVersion = "0.1.0"
 
 	// SpecFingerprint identifies the exact input spec set.
-	SpecFingerprint = "29d5536b3e953ff9"
+	SpecFingerprint = "5360a1802e8fbe1f"
 )
